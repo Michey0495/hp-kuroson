@@ -10,7 +10,7 @@ export default function LoadingScreen() {
         className="h-px bg-kin mb-8"
         style={{ animation: "loading-brush 1.2s ease forwards" }}
       />
-      <h1
+      <p
         className="text-2xl md:text-3xl font-medium text-shiro tracking-[0.3em]"
         style={{
           fontFamily: "var(--font-mincho)",
@@ -19,7 +19,7 @@ export default function LoadingScreen() {
         }}
       >
         黒尊
-      </h1>
+      </p>
       <p
         className="mt-4 text-xs tracking-[0.4em] text-shiro-dim"
         style={{

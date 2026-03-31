@@ -76,6 +76,17 @@ export default function Info() {
               <InfoItem label="駐車場" value="なし（近隣コインパーキングをご利用ください）" />
             </div>
 
+            <div className="pt-6">
+              <a
+                href="tel:0888732624"
+                className="inline-flex items-center gap-3 px-8 py-4 border border-kin/40 text-kin hover:bg-kin/10 transition-all duration-300 cursor-pointer"
+                style={{ fontFamily: "var(--font-mincho)" }}
+              >
+                <span className="text-sm tracking-[0.15em]">ご予約・お問い合わせ</span>
+                <span className="text-base tracking-wider">088-873-2624</span>
+              </a>
+            </div>
+
             <div className="pt-4 space-y-2 text-xs text-shiro/30">
               <p>※お子様のご入店はお断りしております</p>
               <p>※全席禁煙</p>
